@@ -1,0 +1,6 @@
+{
+  "name": "Receitas e Sobremesas",
+  "description": "Um portal culinário completo com compartilhar de receitas, busca avançada por ingredientes, avaliações, blog de culinária e favoritos salvos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

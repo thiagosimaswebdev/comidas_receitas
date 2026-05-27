@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-sleek-orange: #ea580c;
+  --color-sleek-orange-hover: #c2410c;
+  --color-sleek-orange-light: #ffedd5;
+  --color-sleek-dark: #2D241E;
+  --color-sleek-dark-muted: #5A4E46;
+  --color-sleek-bg: #FDFBF9;
+  --color-sleek-bg-alt: #F9F7F5;
+  --color-sleek-border: #EEEEEC;
+}
+
+body {
+  background-color: #FDFBF9;
+  color: #2D241E;
+  font-family: var(--font-sans);
+}
+
